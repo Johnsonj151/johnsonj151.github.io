@@ -1,7 +1,12 @@
 ---
-title: "Home"
+title: "Jesse Johnson"
+draft: false
 ---
 
-Welcome to my ASE 230 Project 2 website.
+This website documents my Video Game REST API for ASE 230 Project 2.
 
-This project is a Video Game REST API built using Laravel, MySQL, Docker, and NGINX. The API allows users to view, search, create, update, and delete video games.
+The API uses Laravel, MySQL, and Docker to store and manage video game information.
+
+- [Projects](/projects/): API tutorial and Docker deployment guide
+- [About](/about/): Information about me and the tools used in this project
+- [GitHub Repository](https://github.com/Johnsonj151/ase230-project2): Project source code

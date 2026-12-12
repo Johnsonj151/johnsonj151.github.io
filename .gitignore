@@ -2,3 +2,8 @@ public/
 resources/_gen/
 .hugo_build.lock
 .env
+public/
+resources/_gen/
+.hugo_build.lock
+.env
+.env.*

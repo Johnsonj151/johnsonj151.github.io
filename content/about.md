@@ -1,7 +1,19 @@
 ---
 title: "About"
+draft: false
 ---
 
-My name is Jesse Johnson. This website documents my Project 2 for ASE 230.
+My name is Jesse Johnson and I am a student in ASE 230 (Server-Side Web Development).
 
-I chose video games for my project because gaming is one of my interests. This project demonstrates REST APIs, database operations, authentication, and Docker deployment.
+For Project 2, I worked on a video game REST API using Laravel, MySQL, and Docker. I chose video games because gaming is one of my interests.
+
+## Skills
+
+- Backend: PHP, Laravel, Eloquent, MySQL
+- Deployment: Docker, NGINX, Git, GitHub Actions
+- Documentation: Markdown and Hugo
+
+## GitHub
+
+- [GitHub Profile](https://github.com/Johnsonj151)
+- [Project 2 Repository](https://github.com/Johnsonj151/ase230-project2)
