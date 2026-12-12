@@ -192,11 +192,11 @@ Response: HTTP 401
 
 ## Project Screenshots
 
-### API Test Results
+### Database and API Response
 
 ![API test results](/images/api-tests.png)
 
-### API Interface
+### Automated API Test Results
 
 ![Video Game API interface](/images/api-interface.png)
 
