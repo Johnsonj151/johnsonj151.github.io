@@ -1,0 +1,5 @@
+baseURL = 'https://johnsonj151.github.io/'
+title = 'Video Game REST API'
+
+[params]
+  github = 'https://github.com/Johnsonj151'
